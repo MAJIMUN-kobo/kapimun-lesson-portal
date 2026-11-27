@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Unityエディタ、C#、シェーダーの使い方をカテゴリ別にまとめたNote記事リンク集です。">
+    <title>Unity使い方ガイド - GameDev.log</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="pixel-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">GameDev<span class="text-accent">.log</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html#portfolio">Games</a></li>
+                    <li><a href="unity-guide.html" aria-current="page">Unity Guide</a></li>
+                    <li><a href="index.html#blog">Note Blogs</a></li>
+                    <li><button class="theme-toggle" id="themeToggle">🌙 Dark</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="unity-guide-page">
+        <section class="guide-hero">
+            <div class="container">
+                <h1 class="section-title">Unity使い方ガイド</h1>
+                <p>Unityの使い方をカテゴリ別にまとめています。各記事の詳しい解説はNoteでご覧いただけます。</p>
+            </div>
+        </section>
+
+        <div class="container guide-content">
+            <div class="guide-search-panel pixel-box">
+                <label for="guideSearch">記事を検索</label>
+                <input id="guideSearch" type="search" placeholder="記事名やキーワードを入力" autocomplete="off">
+            </div>
+
+            <nav class="guide-category-nav" aria-label="Unityガイドのカテゴリ">
+                <a href="#editor">エディタ関連</a>
+                <a href="#csharp">C#関連</a>
+                <a href="#shader">シェーダー関連</a>
+            </nav>
+
+            <p class="guide-no-results" id="guideNoResults" hidden>該当する記事がありません。</p>
+
+            <section class="guide-section pixel-box" id="editor">
+                <h2>エディタ関連</h2>
+                <p class="guide-description">Unityエディタの操作、プロジェクト設定、シーンやアセットの管理に関する記事。</p>
+                <div class="guide-link-list">
+                    <p class="guide-empty">Noteの記事リンクを追加すると、ここに表示されます。</p>
+                </div>
+            </section>
+
+            <section class="guide-section pixel-box" id="csharp">
+                <h2>C#関連</h2>
+                <p class="guide-description">Unityで使うC#、スクリプト、ゲームの動きを作る方法に関する記事。</p>
+                <div class="guide-link-list">
+                    <p class="guide-empty">Noteの記事リンクを追加すると、ここに表示されます。</p>
+                </div>
+            </section>
+
+            <section class="guide-section pixel-box" id="shader">
+                <h2>シェーダー関連</h2>
+                <p class="guide-description">マテリアル、Shader Graph、シェーダー表現に関する記事。</p>
+                <div class="guide-link-list">
+                    <p class="guide-empty">Noteの記事リンクを追加すると、ここに表示されます。</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Your Name. Game Developer Portfolio.</p>
+        </div>
+    </footer>
+</body>
+</html>

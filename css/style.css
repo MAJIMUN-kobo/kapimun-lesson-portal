@@ -562,6 +562,121 @@ footer {
     border-bottom: none;
 }
 
+/* --- Unity guide page --- */
+.guide-hero {
+    padding: 50px 0 25px;
+}
+
+.guide-hero .section-title {
+    margin-bottom: 12px;
+}
+
+.guide-hero p,
+.guide-description {
+    color: var(--text-muted);
+}
+
+.guide-content {
+    padding-bottom: 50px;
+}
+
+.guide-search-panel {
+    display: grid;
+    gap: 8px;
+    padding: 18px;
+    margin-bottom: 25px;
+}
+
+.guide-search-panel label {
+    font-weight: bold;
+}
+
+.guide-search-panel input {
+    width: 100%;
+    padding: 12px;
+    border: 3px solid var(--box-border);
+    background: var(--box-bg);
+    color: var(--text-main);
+    font: inherit;
+}
+
+.guide-category-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.guide-category-nav a {
+    padding: 10px 16px;
+    border: 3px solid var(--box-border);
+    background: var(--box-bg);
+    box-shadow: var(--pixel-shadow);
+}
+
+.guide-category-nav a:hover,
+.guide-category-nav a:focus-visible {
+    background: var(--accent-color);
+    color: #fff;
+}
+
+.guide-section {
+    padding: 24px;
+    margin-bottom: 28px;
+    scroll-margin-top: 24px;
+}
+
+.guide-section h2 {
+    margin-bottom: 8px;
+    font-size: 1.6rem;
+}
+
+.guide-description {
+    margin-bottom: 20px;
+}
+
+.guide-link-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 16px;
+}
+
+.guide-link-card {
+    display: block;
+    padding: 16px;
+    border: 3px solid var(--box-border);
+    background: var(--bg-color);
+    box-shadow: var(--pixel-shadow);
+}
+
+.guide-link-card:hover,
+.guide-link-card:focus-visible {
+    transform: translate(-3px, -3px);
+    background: var(--color-unity);
+}
+
+.guide-link-card h3 {
+    margin-bottom: 6px;
+}
+
+.guide-link-card p,
+.guide-empty {
+    color: var(--text-muted);
+}
+
+.guide-empty {
+    padding: 16px;
+    border: 2px dashed var(--box-border);
+}
+
+.guide-no-results {
+    padding: 18px;
+    margin-bottom: 24px;
+    text-align: center;
+    border: 2px dashed var(--box-border);
+    background: var(--box-bg);
+}
+
 /* スクロールアニメーション（ドット風に少しカクっと出す） */
 .reveal-up {
     opacity: 0;

@@ -78,6 +78,41 @@ document.addEventListener('DOMContentLoaded', () => {
     setupFilter('portfolioFilters', '#portfolio .card');
     setupFilter('blogFilters', '#blog .blog-item');
 
+    const guideSearch = document.getElementById('guideSearch');
+    if (guideSearch) {
+        const guideSections = document.querySelectorAll('.guide-section');
+        const guideNoResults = document.getElementById('guideNoResults');
+
+        guideSearch.addEventListener('input', () => {
+            const query = guideSearch.value.trim().toLocaleLowerCase();
+            let visibleCount = 0;
+
+            guideSections.forEach(section => {
+                const links = section.querySelectorAll('.guide-link-card');
+                if (links.length === 0) {
+                    section.hidden = query.length > 0;
+                    return;
+                }
+
+                let sectionVisibleCount = 0;
+                links.forEach(link => {
+                    const isMatch = link.textContent.toLocaleLowerCase().includes(query);
+                    link.hidden = !isMatch;
+                    if (isMatch) {
+                        sectionVisibleCount += 1;
+                        visibleCount += 1;
+                    }
+                });
+
+                section.hidden = query.length > 0 && sectionVisibleCount === 0;
+            });
+
+            if (guideNoResults) {
+                guideNoResults.hidden = query.length === 0 || visibleCount > 0;
+            }
+        });
+    }
+
 
     /* =========================================================================
        3. スクロールアニメーション機能 (Intersection Observer API)
