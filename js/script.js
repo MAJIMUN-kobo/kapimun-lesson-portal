@@ -88,20 +88,28 @@ document.addEventListener('DOMContentLoaded', () => {
             let visibleCount = 0;
 
             guideSections.forEach(section => {
-                const links = section.querySelectorAll('.guide-link-card');
-                if (links.length === 0) {
-                    section.hidden = query.length > 0;
-                    return;
-                }
-
                 let sectionVisibleCount = 0;
-                links.forEach(link => {
-                    const isMatch = link.textContent.toLocaleLowerCase().includes(query);
-                    link.hidden = !isMatch;
-                    if (isMatch) {
-                        sectionVisibleCount += 1;
-                        visibleCount += 1;
+                const groups = section.querySelectorAll('.guide-topic-group');
+
+                groups.forEach(group => {
+                    const links = group.querySelectorAll('.guide-link-card');
+                    if (links.length === 0) {
+                        group.hidden = query.length > 0;
+                        return;
                     }
+
+                    let groupVisibleCount = 0;
+                    links.forEach(link => {
+                        const isMatch = link.textContent.toLocaleLowerCase().includes(query);
+                        link.hidden = !isMatch;
+                        if (isMatch) {
+                            groupVisibleCount += 1;
+                            sectionVisibleCount += 1;
+                            visibleCount += 1;
+                        }
+                    });
+
+                    group.hidden = query.length > 0 && groupVisibleCount === 0;
                 });
 
                 section.hidden = query.length > 0 && sectionVisibleCount === 0;
