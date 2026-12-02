@@ -313,6 +313,54 @@ nav a:hover {
     box-shadow: 0 0 0 var(--box-border);
 }
 
+/* --- Homepage Unity guide link --- */
+.guide-promo-section {
+    padding-top: 0;
+}
+
+.guide-promo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 28px;
+    background: var(--box-bg);
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.guide-promo:hover,
+.guide-promo:focus-visible {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0 var(--box-border);
+    background: var(--color-unity);
+}
+
+.guide-promo h2 {
+    margin: 6px 0;
+    font-size: 1.8rem;
+}
+
+.guide-promo p {
+    color: var(--text-muted);
+}
+
+.guide-promo-action {
+    flex: 0 0 auto;
+    padding: 12px 18px;
+    border: 3px solid var(--box-border);
+    background: var(--accent-color);
+    color: #fff;
+    box-shadow: 2px 2px 0 var(--box-border);
+}
+
+@media (max-width: 600px) {
+    .guide-promo {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+}
+
 /* --- ブログリスト (Note) --- */
 .section-header {
     margin-bottom: 10px;
